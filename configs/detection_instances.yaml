@@ -1,0 +1,23 @@
+seed: 42
+manifest: data/objects.jsonl
+output: outputs/maskrcnn
+model:
+  architecture: maskrcnn
+  classes: 2
+  pretrained: true
+  size: 512
+  max_size: 1024
+size: 512
+batch_size: 2
+learning_rate: 0.0001
+epochs: 100
+lr_step: 20
+patience: 15
+device: auto
+amp: true
+score_threshold: 0.5
+weed_labels: [1]
+group_names: {"1": unbekannt}
+# Change only with verified individual-plant annotations; weed patches are not plants.
+count_unit: annotated_object
+commercial: false

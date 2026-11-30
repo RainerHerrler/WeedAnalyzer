@@ -1,0 +1,7 @@
+-r requirements.txt
+rfdetr[train]==1.12.1
+pytorch-lightning==2.6.6
+transformers==5.24.0
+supervision==0.32.0
+# PyArrow 26 requires NumPy 2 at runtime; keep compatibility with NumPy 1.26.
+pyarrow==19.0.1

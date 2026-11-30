@@ -1,0 +1,30 @@
+{
+  "synthetic_only": true,
+  "segmentation_training": true,
+  "resume": true,
+  "calibration": true,
+  "evaluation": true,
+  "bonitur_export": true,
+  "deeplab_forward": true,
+  "detection_training": true,
+  "cuda_available": false,
+  "scientific_validation": false,
+  "unit_test_exit_code": 0,
+  "date": "2026-11-23",
+  "environment": {
+    "torch": "2.6.0+cpu",
+    "torchvision": "0.21.0+cpu",
+    "segmentation_models_pytorch": "0.4.0",
+    "cv2": "4.11.0",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "sklearn": "1.6.1",
+    "yaml": "6.0.2",
+    "matplotlib": "3.10.1",
+    "tensorboard": "2.19.0",
+    "torchmetrics": "1.6.3",
+    "pytest": "8.3.5",
+    "python": "3.10.20",
+    "platform": "Windows-10-10.0.26200-SP0"
+  }
+}

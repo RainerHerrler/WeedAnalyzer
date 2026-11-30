@@ -1,0 +1,19 @@
+seed: 42
+manifest: data/manifest.jsonl
+output: outputs/unet
+model:
+  architecture: unet
+  encoder: resnet18
+  classes: 5
+  pretrained: true
+size: 512
+batch_size: 4
+learning_rate: 0.0003
+weight_decay: 0.0001
+epochs: 100
+lr_step: 20
+patience: 15
+device: auto
+amp: true
+threads: 4
+commercial: false

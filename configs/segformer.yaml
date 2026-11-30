@@ -1,0 +1,21 @@
+# Vergleichslauf zu U-Net/ResNet18 (configs/segmentation.yaml): gleiche Daten, gleicher Split.
+# Hinweis: MiT-ImageNet-Gewichte (NVIDIA) sind nicht fuer kommerzielle Nutzung freigegeben.
+seed: 42
+manifest: data/manifest.jsonl
+output: outputs/segformer
+model:
+  architecture: segformer
+  encoder: mit_b1
+  classes: 5
+  pretrained: true
+size: 512
+batch_size: 8
+learning_rate: 0.0001
+weight_decay: 0.01
+epochs: 100
+lr_step: 20
+patience: 15
+device: auto
+amp: true
+threads: 4
+commercial: false

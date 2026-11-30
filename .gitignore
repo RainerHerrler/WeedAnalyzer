@@ -1,0 +1,28 @@
+# Python / Umgebung
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.pytest_cache/
+.test-deps/
+
+# Daten, Ergebnisse und Modelle (Datenlizenz nichtkommerziell, nicht weitergeben)
+data/
+outputs/
+*.pt
+*.pth
+*.ckpt
+*.tar
+*.zip
+
+# Lokale Konfiguration, Bilder und Berichte mit Fremdmaterial
+.codex/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+
+# Erzeugte Beispielbilder und Auswertungen
+generated/
+generated_top/

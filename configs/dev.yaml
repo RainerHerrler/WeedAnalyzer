@@ -1,0 +1,18 @@
+seed: 42
+manifest: outputs/smoke/manifest.jsonl
+output: outputs/smoke/train
+model:
+  architecture: unet
+  encoder: resnet18
+  classes: 5
+  pretrained: false
+size: 64
+batch_size: 2
+learning_rate: 0.001
+epochs: 2
+lr_step: 1
+patience: 3
+device: cpu
+amp: false
+threads: 2
+commercial: false

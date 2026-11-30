@@ -1,0 +1,22 @@
+{
+  "source_to_detection": {
+    "32": 2,
+    "48": 3,
+    "38": 4,
+    "33": 5,
+    "69": 6
+  },
+  "group_names": {
+    "1": "andere_beikraeuter",
+    "2": "Red-root amaranth",
+    "3": "Meadow-grass",
+    "4": "Creeping thistle",
+    "5": "White goosefoot",
+    "6": "Green bristlegrass"
+  },
+  "classes": 7,
+  "selected_by": "training annotations only",
+  "min_train_objects": 8,
+  "count_unit": "individual_plant",
+  "unit_basis": "CropAndWeed per-plant bbox and stem annotations"
+}

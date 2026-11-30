@@ -1,0 +1,17 @@
+seed: 42
+manifest: data/reference_manifest.jsonl
+output: outputs/reference_finetune
+model:
+  architecture: unet
+  encoder: resnet18
+  classes: 5
+  pretrained: false
+size: 512
+batch_size: 4
+learning_rate: 0.00003
+epochs: 50
+lr_step: 10
+patience: 10
+device: auto
+amp: true
+commercial: false

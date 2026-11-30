@@ -1,0 +1,35 @@
+{
+  "images": 128,
+  "groups": 42,
+  "classes": [
+    "soil",
+    "weed",
+    "crop",
+    "trunk",
+    "obstacle"
+  ],
+  "licenses": [
+    "AIT non-commercial; no data redistribution"
+  ],
+  "splits": {
+    "train": 59,
+    "val": 16,
+    "calibration": 19,
+    "test": 34
+  },
+  "segmentation_images": 128,
+  "detection_images": 128,
+  "class_pixels": {
+    "0": 253994919,
+    "1": 5631936,
+    "2": 4167910,
+    "3": 0,
+    "4": 0
+  },
+  "resolutions": [
+    [
+      1088,
+      1920
+    ]
+  ]
+}

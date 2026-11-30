@@ -1,0 +1,19 @@
+seed: 42
+manifest: data/cropandweed/manifest.jsonl
+output: outputs/weed_pretraining/a100_segmentation
+model:
+  architecture: unet
+  encoder: resnet18
+  classes: 5
+  pretrained: true
+size: 512
+batch_size: 16
+learning_rate: 0.0003
+epochs: 80
+lr_step: 10
+patience: 15
+device: cuda
+threads: 4
+amp: true
+commercial: false
+log_every: 10

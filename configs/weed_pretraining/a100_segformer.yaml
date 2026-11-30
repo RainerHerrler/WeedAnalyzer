@@ -1,0 +1,19 @@
+seed: 42
+manifest: data/cropandweed/manifest.jsonl
+output: outputs/weed_pretraining/a100_segformer
+model:
+  architecture: segformer
+  encoder: mit_b1
+  classes: 5
+  pretrained: true
+size: 512
+batch_size: 16
+learning_rate: 0.0001
+epochs: 80
+lr_step: 10
+patience: 15
+device: cuda
+threads: 4
+amp: true
+commercial: false
+log_every: 10

@@ -1,0 +1,34 @@
+seed: 42
+manifest: data/cropandweed/species_manifest.jsonl
+output: outputs/weed_pretraining/rfdetr_small
+model:
+  architecture: rfdetr
+  variant: small
+  classes: 10
+  resolution: 768
+  max_detections: 100
+batch_size: 8
+grad_accum_steps: 2
+learning_rate: 0.0001
+lr_encoder: 0.00015
+epochs: 60
+patience: 12
+device: cuda
+threads: 4
+data_workers: 16
+loader_workers: 16
+commercial: false
+score_threshold: 0.5
+selection_metric: map
+weed_labels: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+group_names:
+  '1': andere_beikraeuter
+  '2': Green bristlegrass
+  '3': Meadow-grass
+  '4': Creeping thistle
+  '5': White goosefoot
+  '6': Small geranium
+  '7': Cornflower
+  '8': Potato weed
+  '9': German chamomile
+count_unit: individual_plant
