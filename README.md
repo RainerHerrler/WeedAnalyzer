@@ -27,6 +27,14 @@ Training und Test auf dem öffentlichen Datensatz **CropAndWeed** (Acker, Reihen
 - **Eigene Daten fehlen noch.** Fotos aus Obstanlagen, die den Fall abbilden, werden im geplanten Vorhaben erhoben. Ein Fine-Tuning-Weg dafür ist vorbereitet.
 - **Nur Vorstudie.** Trainierte Modelle stammen aus nichtkommerziellen Daten und werden nicht veröffentlicht, siehe [THIRD_PARTY.md](THIRD_PARTY.md).
 
+## Vorwissen der THWS
+
+Die Technische Hochschule Würzburg-Schweinfurt (THWS) baut für dieses Vorhaben auf Vorwissen in der Bildverarbeitung in der Landwirtschaft und in der Datengenerierung auf:
+
+- **Bildverarbeitung in der Landwirtschaft:** Ein aktuelles Promotionsprojekt untersucht die KI-gestützte Segmentierung von Pflanzzeilen in Weinbergen aus Satellitenbildern (Patil et al. 2026). Diese Vorarbeit liefert Erfahrungen zur Auswertung von Bilddaten und zur Erkennung landwirtschaftlicher Reihenstrukturen.
+- **Vorstudie WeedAnalyzer (dieses Repository):** Die Erkennung von Pflanzen im Baumstreifen wurde mit Standardmethoden erprobt. Auf den Referenzdaten lässt sich der Deckungsgrad gut bestimmen und einzelne Pflanzen lassen sich klassifizieren. Schwierigkeiten bestehen vor allem bei der Bestimmung der Pflanzenzahl bei hohem Deckungsgrad. Eine Validierung im Baumstreifen steht noch aus (siehe oben).
+- **Datengenerierung:** Ein weiteres Projekt am Center für Robotik (CERI) nutzte synthetische Bilddaten, um KI-Modelle zur Segmentierung von Objekten zu trainieren (Endres et al. 2022; GRASS). Dieser Ansatz ist auch hier vielversprechend und lässt sich auf Pflanzenbilder aus der Roboterperspektive übertragen. Ein erster Generator für synthetische Baumstreifen-Bilder liegt in [`generator/`](generator/README.md).
+
 ## Was das Repository enthält
 
 Ausführbares PyTorch-Forschungsprojekt für RGB-Bilder: U-Net, DeepLabV3+ und SegFormer liefern semantische Masken und den Deckungsgrad. RF-DETR Small liefert Pflanzenboxen und Artenklassen. Das Boniturmodul verbindet die unabhängig trainierten Komponenten. Dazu kommen Datenaufbereitung, Kalibrierung (Temperature Scaling, isotone Regression), Auswertung mit Bootstrap-Konfidenzintervallen und Tests (30 bestanden). Detektor-Anleitung: [RF-DETR](docs/RFDETR.md).
@@ -163,3 +171,9 @@ python scripts/package_source.py
 Der Pilot lädt höchstens einen begrenzten Archivanteil und ist kein Ersatz für
 den vollständigen Datensatz. Download-, Trainings- und Ergebnisordner bleiben
 aus dem erzeugten Open-Source-Archiv ausgeschlossen.
+
+## Referenzen
+
+- Patil, M.; Borrmann, D.; Herrler, R. (2026): Generating Vineyard Occupancy Maps from Historical Multitemporal Satellite Imagery for Autonomous Vineyard Exploration. 2026 6th International Conference on Robotics, Automation, and Artificial Intelligence (RAAI), zur Veröffentlichung angenommen; Seiten und DOI noch nicht verfügbar.
+- THWS/CERI: GRASS – Grasping into the Shelf, <https://robotik.thws.de/forschung/projekte/grass/> (Abruf: 24.11.2026).
+- Endres, F.; Reinhart, L.; Kaupp, T.; Willert, V. (2022): Perspektiveninvariante Inferenz von Eckpunkten in Packmustern von Kartonagen. Forum Bildverarbeitung 2022, S. 201–214, <https://doi.org/10.58895/ksp/1000150865-17>.
