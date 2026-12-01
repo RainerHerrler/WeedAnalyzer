@@ -18,6 +18,7 @@ outputs/
 # Lokale Konfiguration, Bilder und Berichte mit Fremdmaterial
 .codex/
 *.png
+!docs/images/bonitur_beispiel.png
 *.jpg
 *.jpeg
 *.pdf

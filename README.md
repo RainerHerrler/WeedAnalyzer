@@ -21,6 +21,12 @@ Training und Test auf dem öffentlichen Datensatz **CropAndWeed** (Acker, Reihen
 - **SegFormer gegen U-Net:** nur ein schwacher Vorteil (Differenz 0,049 Prozentpunkte, Konfidenzintervall [0,003; 0,103]). Bei hoher Deckung (ab 10 %) ist das U-Net besser. Eine Architekturüberlegenheit ist nicht belegt: ein Trainingslauf, unterschiedliche Trainingsrezepte, SegFormer endete am Epochenlimit.
 - **Schwachstellen:** Bei hoher Deckung (ab 10 %) steigt der Fehler auf rund 1,8 Prozentpunkte, der größte Einzelfehler liegt bei 20,5 Prozentpunkten. Die Detektion findet nur etwa 41 % der Pflanzen und zählt im Schnitt 3,3 Objekte pro Bild zu wenig. Für Pflanzenzahlen je Quadratmeter reicht sie nicht.
 
+### Beispielausgabe
+
+![Beispielausgabe der Bonitur: Eingangsbild, Vorhersage, Überlagerung](docs/images/bonitur_beispiel.png)
+
+*Ausgabe des SegFormer-Modells (ohne Nachtraining) auf einem Bild einer Apfelbaumreihe: links das Eingangsbild, in der Mitte die Vorhersage (braun Boden, grün Beikraut, gelb Kultur, hier Gras und Bäume), rechts die Überlagerung. **Das Eingangsbild ist KI-generiert** und kein Feldfoto, die Ausgabe ist daher nur eine Illustration der Pipeline und keine Validierung.*
+
 ## Was diese Ergebnisse nicht zeigen
 
 - **Keine Validierung im Baumstreifen.** CropAndWeed zeigt Ackerkulturen aus der Vogelperspektive. Baumstreifen haben Stämme, Pfähle, Mulch, Gras und eine andere Kameraperspektive. Die Zahlen belegen die Funktionsfähigkeit der Pipeline, nicht die Eignung für den Anwendungsfall.
